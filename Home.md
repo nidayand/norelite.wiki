@@ -1,3 +1,1 @@
-Welcome to the norelite wiki!
-
-A demo using live data: http://norelite.mybluemix.net/red/
+A demo using live data: http://goo.gl/T6Ag9P
