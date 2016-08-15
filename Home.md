@@ -78,7 +78,7 @@ The rfxcom node is a node to be used with [node-red-contrib-rfxcom](https://gith
 **NOTE: Not yet tested with a hardware device**
 The tellstick node is a node to be used with [node-red-contrib-tellstick](https://www.npmjs.com/package/node-red-contrib-tellstick) . It will translate the output from a nrl-switch node into a format understood by [node-red-contrib-tellstick](https://www.npmjs.com/package/node-red-contrib-tellstick) who will send the instructions to the connected hardware.
 
-![tellstick](https://cloud.githubusercontent.com/assets/2181965/15707179/9e4fbbd6-27f7-11e6-8fb8-81a9e94dda6c.png)
+![tellstick](https://cloud.githubusercontent.com/assets/2181965/17677446/1239a586-6333-11e6-810d-ee2d09c8a54a.png)
 
 ### nrl-zwave node
 **NOTE: Not yet tested with a hardware device**
