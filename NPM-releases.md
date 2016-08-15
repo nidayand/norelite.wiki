@@ -1,3 +1,7 @@
+1.4.0
+- Is now receiving device information directly from node-red-contrib-tellstick. Much better integration and easier to configure!
+
+---
 1.3.6
 - Updated description on nrl-zwave
 - New icons for device nodes to easier see the type
