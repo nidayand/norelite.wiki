@@ -11,6 +11,8 @@
 
 The nrl-tellstick node with make the instruction for tellstick-out node and nrl-limit will make sure that you are not bursting the tellstick-out node. Nrl-limit will also, continously, check the buffer or received messages and if there is a new instruction later in the queue it will discard the first instruction.
 
+    [{"id":"bdb1f293.5bdf7","type":"tellstick-out","z":"1f5735b2.ba0cfa","name":"","device":"","devicefriendlyname":"","method":"dim","dimlevel":0,"x":972,"y":581,"wires":[]},{"id":"e0bf45aa.adc6f8","type":"nrl-tellstick-out","z":"1f5735b2.ba0cfa","name":"kjelle","code":"4","dimmable":false,"x":559,"y":530,"wires":[["a6d53694.62e5c8"]]},{"id":"1d08d7ca.eb6868","type":"nrl-tellstick-out","z":"1f5735b2.ba0cfa","name":"test","code":"2","dimmable":false,"x":564,"y":588,"wires":[["a6d53694.62e5c8"]]},{"id":"75a09b6e.e34524","type":"nrl-tellstick-out","z":"1f5735b2.ba0cfa","name":"test2","code":"3","dimmable":true,"x":562,"y":636,"wires":[["a6d53694.62e5c8"]]},{"id":"a6d53694.62e5c8","type":"nrl-limit","z":"1f5735b2.ba0cfa","name":"","rate":"30","rateUnits":"minute","x":777,"y":584,"wires":[["bdb1f293.5bdf7"]]}]
+
 <a name="UseamixofPT2262andARCdevices"/>Use a mix of PT2262 and ARC (e.g. Nexa) devices
 ----
 I ran into a scenario where I want to control both Lightning4 based devices (PT2262 encryption) and ARC based such as Nexa devices and I've found a way to do that. See the following flow as an example.
