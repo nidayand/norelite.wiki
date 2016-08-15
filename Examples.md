@@ -16,7 +16,7 @@ The nrl-tellstick node with make the instruction for tellstick-out node and nrl-
 <a name="UseamixofPT2262andARCdevices"/>Use a mix of PT2262 and ARC (e.g. Nexa) devices (snippet)
 ----
 I ran into a scenario where I want to control both Lightning4 based devices (PT2262 encryption) and ARC based such as Nexa devices and I've found a way to do that. See the following flow as an example.
-It is using node-red-contrib-rfxcom.
+It is using node-red-contrib-rfxcom. In the example below is "Livingroom windows" simulating an PT2262 switch and "Hallway" a Nexa (arc protocol) device.
 
 ![](https://cloud.githubusercontent.com/assets/2181965/17678954/9ff7b4d4-6339-11e6-979f-72c46bf4cf7d.png)
 
