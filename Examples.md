@@ -1,9 +1,9 @@
-* [Using node-red-contrib-tellstick](#Using_node-red-contrib-tellstick)
-* [Use a mix of PT2262 and ARC (e.g. Nexa) devices](#UseamixofPT2262andARCdevices)
+* [Using node-red-contrib-tellstick (snippet)](#Using_node-red-contrib-tellstick)
+* [Use a mix of PT2262 and ARC (e.g. Nexa) devices (snippet)](#UseamixofPT2262andARCdevices)
 
 
 ***
-<a name="Using_node-red-contrib-tellstick"/>Using node-red-contrib-tellstick
+<a name="Using_node-red-contrib-tellstick"/>Using node-red-contrib-tellstick (snippet)
 ----
 * Simply have an "empty" tellstick-out node. I.e. don't select a device in the configuration
 * Add the nrl-tellstick node and select the node to be used and wire them together with an nrl-limit node in between
@@ -13,7 +13,7 @@ The nrl-tellstick node with make the instruction for tellstick-out node and nrl-
 
     [{"id":"bdb1f293.5bdf7","type":"tellstick-out","z":"1f5735b2.ba0cfa","name":"","device":"","devicefriendlyname":"","method":"dim","dimlevel":0,"x":972,"y":581,"wires":[]},{"id":"e0bf45aa.adc6f8","type":"nrl-tellstick-out","z":"1f5735b2.ba0cfa","name":"kjelle","code":"4","dimmable":false,"x":559,"y":530,"wires":[["a6d53694.62e5c8"]]},{"id":"1d08d7ca.eb6868","type":"nrl-tellstick-out","z":"1f5735b2.ba0cfa","name":"test","code":"2","dimmable":false,"x":564,"y":588,"wires":[["a6d53694.62e5c8"]]},{"id":"75a09b6e.e34524","type":"nrl-tellstick-out","z":"1f5735b2.ba0cfa","name":"test2","code":"3","dimmable":true,"x":562,"y":636,"wires":[["a6d53694.62e5c8"]]},{"id":"a6d53694.62e5c8","type":"nrl-limit","z":"1f5735b2.ba0cfa","name":"","rate":"30","rateUnits":"minute","x":777,"y":584,"wires":[["bdb1f293.5bdf7"]]}]
 
-<a name="UseamixofPT2262andARCdevices"/>Use a mix of PT2262 and ARC (e.g. Nexa) devices
+<a name="UseamixofPT2262andARCdevices"/>Use a mix of PT2262 and ARC (e.g. Nexa) devices (snippet)
 ----
 I ran into a scenario where I want to control both Lightning4 based devices (PT2262 encryption) and ARC based such as Nexa devices and I've found a way to do that. See the following flow as an example.
 It is using node-red-contrib-rfxcom.
