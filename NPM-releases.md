@@ -4,6 +4,7 @@ Next release
 ---
 1.4.1
 - Moved documentation. Now linking to the github wiki
+- More documentation on nrl-tellstick
 
 ---
 1.4.0
