@@ -89,7 +89,7 @@ The zwave node is a node to be used with [node-red-contrib-openzwave](https://ww
 
 Custom nodes
 ------------
-All nodes except for `nrl-source` expects a certain format of `msg.payload`. If any custom node is used in between norelite nodes the payload needs to have the following structure (and if it doesn't the next norelite node in the flow will not accept the message and output an warning in the log):
+All nodes except for `nrl-source` and `nrl-limit` expects a certain format of `msg.payload`. If any custom node is used in between norelite nodes the payload needs to have the following structure (and if it doesn't the next norelite node in the flow will not accept the message and output an warning in the log):
 ```javascript
     {
     	lid: "identifier",
@@ -101,7 +101,7 @@ All nodes except for `nrl-source` expects a certain format of `msg.payload`. If 
  - lid
 	 - a unique identifier that identifies the sending node. E.g. node.id
  - status
-	 - 0 if the incoming message is inactive (isntruction is not active)
+	 - 0 if the incoming message is inactive (instruction is not active)
 	 - 1 if the incoming instruction is active
  - type
 	 - rule = message is based on rule
@@ -112,7 +112,7 @@ All nodes except for `nrl-source` expects a certain format of `msg.payload`. If 
 		 - Can be used to turn off/on specific lights and override scenario and rules
 	 - value = 0 to 100 to be able to dim a light.
 
-**NOTE: Every node within an norelite flow needs to always pass the message further. If the message is not a valid one/active just set status = 0**
+**NOTE: Every node within an norelite flow needs to always pass the message further in order to know if the a device should be turned on or off. If the message is not a valid one/active just set status = 0**
 
 A simple example of a custom node in an norelite flow using the `function` node:
 ```javascript
