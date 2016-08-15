@@ -1,3 +1,7 @@
+Next release
+- Moved documentation. Now linking to the github wiki
+
+---
 1.4.0
 - nrl-tellstick is now receiving device information directly from node-red-contrib-tellstick. Much better integration and easier to configure!
 
