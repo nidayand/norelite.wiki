@@ -1,5 +1,0 @@
-1. Add a source node. Source nodes are used as input to the evaluation node and one ore many source nodes can be used to evaluate a rule. Source nodes can expire if required. This can be useful when only triggers are received - e.g. a PIR is sending a "movement is detected" message and that should be valid for X seconds.
-1. Add a eval node and create a rule. E.g. If "movement" (name of the source) is larger than 0 the rule will be true. If true the eval node will send a message in the flow instructing to turn on something
-1. Let's say that I am communicating with a Tellstick hardware. Add an nrl-tellstick node where I configure the Tellstick switch identifier with its code
-1. I want to avoid heavy bursting on the transmitter so I'll add the nrl-limit node as well and set how many messages it should output per minute. The limit node will, for every message, check if there are newer messages in the queue that have contradicting outputs (e.g. first message turns off and a message later in the queue says turn on) it will scrap the first message in the queue
-1. Finally add the node-red-contrib-tellstick node that interacts with the transmitter hardware
