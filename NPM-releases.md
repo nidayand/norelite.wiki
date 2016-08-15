@@ -1,5 +1,5 @@
 1.4.0
-- Is now receiving device information directly from node-red-contrib-tellstick. Much better integration and easier to configure!
+- nrl-tellstick is now receiving device information directly from node-red-contrib-tellstick. Much better integration and easier to configure!
 
 ---
 1.3.6
