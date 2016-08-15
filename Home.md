@@ -87,16 +87,6 @@ The zwave node is a node to be used with [node-red-contrib-openzwave](https://ww
 
 ![openzwave](https://cloud.githubusercontent.com/assets/2181965/16298796/68e7a16a-3937-11e6-9364-bcbccb88513b.png)
 
-Next on the to do list
------
-
- - ~~Improve the node documentation~~
- - ~~Hysteresis of source values~~
- - Manage a source value evaluation that needs to have been "true" for a certain amount of time 
- - ~~Support scenario nodes~~
- - ~~Hold value for a certain time if switching On->Off or Off->On~~
- - ~~Limit load on device node and clear buffer if new instructions are received~~
-
 Custom nodes
 ------------
 All nodes except for `nrl-source` expects a certain format of `msg.payload`. If any custom node is used in between norelite nodes the payload needs to have the following structure (and if it doesn't the next norelite node in the flow will not accept the message and output an warning in the log):
