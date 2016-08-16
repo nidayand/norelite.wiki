@@ -1,5 +1,6 @@
 Next release
 * Redesign of nrl-zwave. Instead of typing in a device number the list of available switches is displayed in a drop-down together with additional device information
+* Typo in description of nrl-tellstick. Also fixed the icons in the config
 
 ---
 1.4.1
