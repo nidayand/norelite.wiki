@@ -84,8 +84,9 @@ When configuring nrl-tellstick it will retrieve the devices are been configured 
 ### nrl-zwave node
 **NOTE: Not yet tested with a hardware device**
 The zwave node is a node to be used with [node-red-contrib-openzwave](https://www.npmjs.com/package/node-red-contrib-openzwave) . It will translate the output from a nrl-switch node into a format understood by [node-red-contrib-openzwave](https://www.npmjs.com/package/node-red-contrib-openzwave) who will send the instructions to the connected hardware.
+Devices are being managed by node-red-contrib-openzwave and simply select the device that is appliable for this flow.
 
-![openzwave](https://cloud.githubusercontent.com/assets/2181965/16298796/68e7a16a-3937-11e6-9364-bcbccb88513b.png)
+![openzwave](https://cloud.githubusercontent.com/assets/2181965/17696435/827b0a44-63ae-11e6-8918-9d5cdfed6b66.png)
 
 Custom nodes
 ------------
