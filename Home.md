@@ -83,8 +83,8 @@ When configuring nrl-tellstick it will retrieve the devices are been configured 
 
 ### nrl-zwave node
 **NOTE: Not yet tested with a hardware device**
-The zwave node is a node to be used with [node-red-contrib-openzwave](https://www.npmjs.com/package/node-red-contrib-openzwave) . It will translate the output from a nrl-switch node into a format understood by [node-red-contrib-openzwave](https://www.npmjs.com/package/node-red-contrib-openzwave) who will send the instructions to the connected hardware.
-Devices are being managed by node-red-contrib-openzwave and simply select the device that is appliable for this flow.
+The zwave node is a node to be used with [node-red-contrib-openzwave](https://www.npmjs.com/package/node-red-contrib-openzwave) . It will translate the output from a nrl-switch node into a format understood by [node-red-contrib-openzwave](https://www.npmjs.com/package/node-red-contrib-openzwave) who will send the instructions to the connected hardware.  
+Devices are being managed by node-red-contrib-openzwave and simply select the device that is appliable for this flow.  
 The devices that will be listed are devices configured in node-red-contrib-zwave that supports commandClasses between 37-41. The device variable "ready" also needs to be true in order to be available in the list. If you are troubleshooting you can get all device information that have been registered by node-red-contrib-openzwave by calling the http://your_node_red_ip:1880/norelite/nrl-zwave/getzwavenodes URL.
 
 ![openzwave](https://cloud.githubusercontent.com/assets/2181965/17696435/827b0a44-63ae-11e6-8918-9d5cdfed6b66.png)
