@@ -1,5 +1,8 @@
 Next release
-* TBD
+
+---
+1.4.3
+* nrl-zwave: Incorrect url when calling the backend service. Didn't work when node-red was not in root.
 
 ---
 1.4.2
