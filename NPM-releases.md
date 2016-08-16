@@ -1,5 +1,5 @@
 Next release
-* tbd
+* Redesign of nrl-zwave. Instead of typing in a device number the list of available switches is displayed in a drop-down together with additional device information
 
 ---
 1.4.1
