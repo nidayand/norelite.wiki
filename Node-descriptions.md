@@ -1,3 +1,6 @@
+### nrl-on node
+The node will always send out an Active/On instruction that can be used later to filter the instructions to the end switch. It has no configuration except optionally a name.
+
 ### nrl-source node
 The source node is used to session store variables to be used in the `nrl-eval` node for assessment in the defined rules. When a new input is received it will alert the `nrl-eval` nodes that are using the data for evaluation in the rules.
 
