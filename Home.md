@@ -1,3 +1,7 @@
+Download overview presentation
+-----------
+[norelite overview 1.5.0.pdf](https://github.com/nidayand/norelite/files/719150/norelite.overview.1.5.0.pdf)
+
 Get started
 -----------
 Video tutorial
