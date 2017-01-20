@@ -1,6 +1,8 @@
 Download overview presentation
 -----------
-[norelite overview 1.5.0.pdf](https://github.com/nidayand/norelite/files/719150/norelite.overview.1.5.0.pdf)
+Download [norelite overview 1.5.0.pdf](https://github.com/nidayand/norelite/files/719150/norelite.overview.1.5.0.pdf)
+
+![](https://cloud.githubusercontent.com/assets/2181965/22147688/17a29bba-df0a-11e6-9e7b-fbfba8f499c8.png)
 
 Get started
 -----------
